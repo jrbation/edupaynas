@@ -6,7 +6,7 @@ Instant credential verification and conditional XLM payouts for Filipino graduat
 - **Explorers**: [Stellar Lab](https://lab.stellar.org/r/testnet/contract/CCFHAFECDYAG7MYA2WPXUIU3PWXXC7WP53LZ4XM2YRLZOGZY74TNL57L) | [Stellar Expert](https://stellar.expert/explorer/testnet/contract/CCFHAFECDYAG7MYA2WPXUIU3PWXXC7WP53LZ4XM2YRLZOGZY74TNL57L)
 
 ## Live Demo
-- **Frontend**: [Coming Soon (Vercel/Netlify)](#)
+- **Frontend**: [EduPay Pinas](https://edupaynas2026.vercel.app)
 
 ## Project Overview
 
