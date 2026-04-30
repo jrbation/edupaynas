@@ -34,7 +34,8 @@ Filipino graduates and contract educators often face significant delays in start
 
 ## Project Structure
 - `/contracts`: Soroban smart contracts (Rust).
-- `/frontend`: React + Vite web application.
+- `/src`: Frontend React source code.
+- `index.html`: Main entry point.
 
 ## Prerequisites
 - Rust toolchain (1.70+)  
@@ -51,7 +52,6 @@ soroban contract build
 
 ### 2. Frontend
 ```bash
-cd frontend
 npm install
 npm run dev
 ```
