@@ -3,6 +3,7 @@ node_modules/
 .env
 dist/
 build/
+build_output/
 .next/
 .turbo/
 .vercel

@@ -2,8 +2,8 @@
 Instant credential verification and conditional XLM payouts for Filipino graduates and contract educators.
 
 ## Deployed Smart Contract (Testnet)
-- **Contract ID**: `CCFHAFECDYAG7MYA2WPXUIU3PWXXC7WP53LZ4XM2YRLZOGZY74TNL57L`
-- **Explorers**: [Stellar Lab](https://lab.stellar.org/r/testnet/contract/CCFHAFECDYAG7MYA2WPXUIU3PWXXC7WP53LZ4XM2YRLZOGZY74TNL57L) | [Stellar Expert](https://stellar.expert/explorer/testnet/contract/CCFHAFECDYAG7MYA2WPXUIU3PWXXC7WP53LZ4XM2YRLZOGZY74TNL57L)
+- **Contract ID**: `CDEURRTEX3QUXONWEOLUYA5ICKTZAROQMHMXONFK5QZ5NP6R7NOGEISU`
+- **Explorers**: [Stellar Lab](https://lab.stellar.org/r/testnet/contract/CDEURRTEX3QUXONWEOLUYA5ICKTZAROQMHMXONFK5QZ5NP6R7NOGEISU) | [Stellar Expert](https://stellar.expert/explorer/testnet/contract/CDEURRTEX3QUXONWEOLUYA5ICKTZAROQMHMXONFK5QZ5NP6R7NOGEISU)
 
 ## Live Demo
 - **Frontend**: [EduPay Pinas](https://edupaynas2026.vercel.app)

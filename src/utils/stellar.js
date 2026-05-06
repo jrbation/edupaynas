@@ -68,7 +68,7 @@ export function xlmToPHP(xlm, rate = 8.5) {
  * Mock Soroban contract ABI for display purposes.
  */
 export const CONTRACT_ABI = {
-  contractId: 'CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABSC4',
+  contractId: 'CDEURRTEX3QUXONWEOLUYA5ICKTZAROQMHMXONFK5QZ5NP6R7NOGEISU',
   network: 'Stellar Testnet',
   functions: [
     { name: 'register_credential', args: ['id: BytesN<32>', 'owner: Address', 'school_asset: Address'] },
